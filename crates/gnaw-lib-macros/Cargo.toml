@@ -1,7 +1,9 @@
 [package]
 name = "gnaw-lib-macros"
-version = "0.1.0"
-edition = "2024"
+description = "The macros the gnaw task crates use."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
 
 [dependencies]
 quote = "1.0.45"

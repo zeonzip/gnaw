@@ -1,7 +1,9 @@
 [package]
 name = "gnaw-cli"
-version = "0.1.0"
-edition = "2024"
+description = "The CLI for the gnaw build system."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
 
 [dependencies]
 clap = { version = "4.6.0", features = ["derive"] }
@@ -13,4 +15,4 @@ oswap = "1.0.1"
 serde = { version = "1.0.228", features = ["derive"] }
 thiserror = "2.0.18"
 toml = "1.0.6"
-gnaw-lib = { path = "../gnaw-lib" }
+gnaw-lib = { workspace = true }

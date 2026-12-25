@@ -1,10 +1,12 @@
 [package]
 name = "gnaw-example"
-version = "0.1.0"
-edition = "2024"
+description = "A example build system setup for gnaw."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
 
 [dependencies]
-gnaw-lib = { path= "../gnaw-lib" }
+gnaw-lib = { workspace = true }
 
 [lib]
 crate-type = ["cdylib"]
