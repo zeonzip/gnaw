@@ -10,4 +10,4 @@
 - Gnaw is perfect for those making projects which has a complex and involved build system which uses legacy build tools like CMake, which miss out on modern programmatic idioms.
 - Gnaw is also perfect for the people who want a full rust toolchain across their project while also using the huge rust ecosystem for their tools.
 
-> More information to come, currently in a experimental phase.
+> More information to come, currently in an experimental phase.

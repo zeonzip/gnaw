@@ -15,6 +15,7 @@ pub fn task(_attr: TokenStream, item: TokenStream) -> TokenStream {
 fn task_inner(item: ItemFn) -> Result<TokenStream, Error> {
     let name = &item.sig.ident;
     let task_ident = format_ident!("_gnaw_task_{}", name);
+    let meta_ident = format_ident!("_gnaw_meta_{}", name);
 
     let cloned = item.sig.clone();
 
@@ -44,6 +45,11 @@ fn task_inner(item: ItemFn) -> Result<TokenStream, Error> {
             };)*
 
             #name(#(#variables),*);
+        }
+
+        #[unsafe(no_mangle)]
+        pub extern "C" fn #meta_ident() {
+            
         }
     ).into())
 }

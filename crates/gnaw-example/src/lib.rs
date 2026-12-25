@@ -1,4 +1,3 @@
-use std::fs;
 use gnaw_lib::{shell, task};
 
 #[task]
